@@ -1,0 +1,26 @@
+# Database Search Parameters
+
+Project: Database Search and Annotation
+
+Database: NCBI Protein
+Search Tool: BLAST
+Program: BLASTp
+Database searched: Non-redundant protein sequences (nr)
+
+Query Protein: RecA
+Organism: Escherichia coli K-12 MG1655
+Accession Number: NP_417179.1
+Query Length: 353 amino acids
+
+Job Title: RecA_Ecoli_BLASTp
+Request ID (RID): K1CM8V7N014
+
+Organism Filter: None
+Search Algorithm: blastp
+Other Parameters: Default settings
+
+Search Date: 27-12-2026
+
+Output Files:
+1. blast_results.csv
+2. blast_results.txt
